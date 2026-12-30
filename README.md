@@ -1,8 +1,8 @@
-# Grand Farto
+# Grand Fondo
 
 A cartoon cycling game for a smart trainer: the coast road from Cannes to Monaco and the climbs behind it.
 
-**Play it: https://zendiego.github.io/grand-farto-game/ in Chrome or Edge on a computer.**
+**Play it: https://zendiego.github.io/grand-fondo-game/ in Chrome or Edge on a computer.**
 
 - Close other trainer apps, pedal a few turns, press CONNECT next to TRAINER and pick it. On a Mac, allow Bluetooth for the browser when it asks.
 - Without a trainer the arrow keys do the pedalling.
