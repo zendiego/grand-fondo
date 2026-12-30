@@ -5,6 +5,7 @@ A cartoon cycling game for a smart trainer: the coast road from Cannes to Monaco
 **Play it: https://zendiego.github.io/grand-fondo-game/ in Chrome or Edge on a computer.**
 
 - Close other trainer apps, pedal a few turns, press CONNECT next to TRAINER and pick it. On a Mac, allow Bluetooth for the browser when it asks.
+- FULL SCREEN is the button at the bottom right, or key U. ESC leaves it.
 - Without a trainer the arrow keys do the pedalling.
 - Settings, best scores and trophies are kept in your browser, on this computer only.
 - Fetch the newest version by loading the page again.
